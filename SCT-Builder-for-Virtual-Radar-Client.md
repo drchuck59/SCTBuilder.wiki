@@ -22,7 +22,7 @@ Generation of the very-large text file from the many very-large FAA text files t
 STILL TO DO:
 _Assistance appreciated, but must be in c#_
 
-Convert FAA Approach information 
+- Convert FAA Approach information 
 - Does anyone know of a free CIFP interpretation program?
 - Convert Airport Mapping Database to build ASDEX-like regions (resources?)
 
