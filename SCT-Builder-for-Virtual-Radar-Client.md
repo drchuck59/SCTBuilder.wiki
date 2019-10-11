@@ -6,6 +6,8 @@ SCT Builder is a c# application that takes downloaded [FAA 28-day NASR subscript
 [INFO], [VOR], [NDB], [RUNWAY], [AIRPORT], [ARTCC {<>, HIGH, LOW}], [SID], and [STAR] (with labels) are supported.
 [LABELS] will be added soon.
 
+** CHECK MAGNETIC VARIATION - FAA TEXT FILES FREQUENTLY MISTAKE E AND W (change to a negative value)
+
 To use:
 1. Download and run compile in (free) C# compiler
 2. Download the FAA data and unzip into any folder (remember the folder)
