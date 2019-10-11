@@ -14,8 +14,9 @@ To use:
 5. Complete the essential [INFO] entries
 6. Select an ARTCC or a square (defaults to the ARTCC selected)
 7. (optional) Update the grid views to select/de-select individual items
-8. Write the Sector file (.sct2) to the pre-designated folder
-The file will always be named ARTCC_AIRAC#.sct2, but will prompt if you overwrite the file
+8. Write the Sector file (.sct2) to the pre-designated folder.  
+   The file will always be named ARTCC_AIRAC#.sct2 (e.g., ZJX_1910.sct2).
+   This provides the opportunity to rename the previous file.
 
 Generation of the very-large text file from the many very-large FAA text files takes 1-2 minutes.
 
