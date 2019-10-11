@@ -10,8 +10,8 @@ To use:
 1. Download and run compile in (free) C# compiler
 2. Download the FAA data and unzip into any folder (remember the folder)
    ** The file reads all subfolders and will FAIL if more than one FAA NASR folder is found **
-4. Complete the essential [INFO] entries
-5. Add the data folder and output folder
+4. Add the data folder and output folder
+5. Complete the essential [INFO] entries
 6. Select an ARTCC or a square (defaults to the ARTCC selected)
 7. (optional) Update the grid views to select/de-select individual items
 8. Write the Sector file (.sct2) to the pre-designated folder
